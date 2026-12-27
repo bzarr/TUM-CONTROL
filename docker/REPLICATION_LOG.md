@@ -182,8 +182,9 @@ of eleven parameters to one log (nominal NMPC, no disturbance) does, with the eq
 - The largest one-step error falls from 5.2e-2 m/s and 2.7e-2 rad/s to 3e-16 (rounding), also in the seven logs that were not used
   in the fit (the two logs with failed solves: up to the first failure). The mass, when fitted too, stays at 2520 kg.
 - **These are published values.** The first arXiv version of the EDGAR paper (2309.15492v1, 27 September 2023, Tables 6 and 7) has lf 1.724,
-  lr 1.247, B 10 / 12.4, C 1 / 1.8, E -5 / -5; we compared them after the fit. The second version (16 January 2024) has the values of
-  `Config/EDGAR`. So the vehicle was identified again between the experiments and the release. The exception is Iz: 13600 in both versions, 35000 behind the logs.
+  lr 1.247, B 10 / 12.4, C 1 / 1.8, E -5 / -5, and its front peak 1.1 Fz,f (with l = 3.128 m) is 10840.8; we compared them after the fit. The second version (16 January 2024) has the values of
+  `Config/EDGAR`. So the vehicle was identified again between the experiments and the release. There are two exceptions: Iz is 13600 in both versions and 35000 behind the logs, and the rear peak 2.1 Fz,r of the
+  first version would be 28612, not 24638.8.
 - The prediction model of the MPC uses the same values: the first control of the nominal NMPC agrees with the log to 1e-15.
 - **Horizon of the two SNMPC logs of Fig. 5.** Of all horizons from 0 to 38 nodes, only 15 nodes (1.2 s) gives their first control
   (1.31684904, -0.14321384). The folder names say `uph15`; the paper says 0.4 s (5 nodes).
@@ -252,7 +253,7 @@ Fresh clone of this branch, image built (the unchanged layers with acados and th
 
 ### Not done
 
-- No repeat of the 90 seeded cases with `Config/EDGAR`, no run of the R2NMPC or of the weights-varying MPC, no training.
+- No repeat of the 90 seeded cases with `Config/EDGAR`, no run of the R2NMPC, no evaluation of the weights-varying MPC (only the 10 s above), no training.
 - The noise of the IROS figures is not published, so the seeded runs stay a statistical comparison.
 
 ## Reviewer note (2026-12-27)

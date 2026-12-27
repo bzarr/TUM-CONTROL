@@ -32,7 +32,7 @@ RANGES = {
     "eq7": ([0.1, 0.1, 0.008, 0.8, 0.7, 0.05, 0.001], [0.3, 0.3, 0.017, 1.5, 1.2, 0.08, 0.0017]),
 }
 # Vehicle and tyre parameters behind the authors' ACC 2024 logs, identified with docker/identify_vehicle.py.
-# Except Iz, they are those of the first version of the EDGAR paper (arXiv 2309.15492v1, Tables 6 and 7);
+# Except Iz and Dr, they are those of the first version of the EDGAR paper (arXiv 2309.15492v1, Tables 6 and 7);
 # Config/EDGAR has those of the second version.
 LOGS_VEHICLE = {"lf": 1.724, "lr": 1.247, "l": 2.971, "Iz": 35000.0}
 LOGS_TYRES = {"front": {"Bf": 10.0, "Cf": 1.0, "Df": 10840.815, "Ef": -5.0},
